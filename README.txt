@@ -1,9 +1,35 @@
-IWT Practical File — Extracted Source Codes
+# Introduction to Web Technologies (IWT)
 
-Source: Practical file format IWT (26CSE0106).docx
+This repository contains practical work, assignments, and projects completed as part of the Introduction to Web Technologies (IWT) course at Chitkara University.
 
-- Source code was extracted from the Program sections of Experiments 2–24.
-- Experiment 1 contains architecture explanation/procedure rather than a code listing, so it is not included.
-- Exact duplicate code files were included only once.
-- Files are grouped by practical number. Where the document supplied a filename, it has been retained.
-- Local image/audio/video asset files referenced by HTML are not included because they were not embedded as source-code files in the practical document.
+## Topics Covered
+
+- Fundamentals of the Internet and World Wide Web
+- Client-Server Architecture
+- Frontend and Backend Development
+- HTML5 – Structure and Semantic Elements
+- CSS3 – Styling and Layout
+- Flexbox and CSS Grid
+- JavaScript – Basics and DOM Manipulation
+- Responsive Web Design
+- Web Pages and Mini Projects
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Tools Used
+
+- Visual Studio Code
+- Web Browsers
+- Git and GitHub
+
+## About
+
+This repository serves as a collection of my learning, practical implementations, and projects developed while exploring the fundamentals of web development.
+
+**University:** Chitkara University  
+**Course:** B.E. CSE Core  
+**Subject:** Introduction to Web Technologies (IWT)
