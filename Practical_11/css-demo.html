@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Styling Demo</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: darkblue;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .description {
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            text-align: justify;
+            color: #444;
+        }
+
+        #highlight {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 style="color: white;">
+            Welcome to CSS Styling
+        </h1>
+    </header>
+
+    <main>
+
+        <h2>Introduction to CSS</h2>
+
+        <p class="description">
+            CSS stands for Cascading Style Sheets.
+            It is used to design and style HTML webpages.
+            CSS controls colors, fonts, spacing and layout.
+        </p>
+
+        <p id="highlight">
+            This paragraph demonstrates the use of
+            an ID selector and background color.
+        </p>
+
+        <div class="box">
+            <h3>Types of CSS</h3>
+            <ul>
+                <li>Inline CSS</li>
+                <li>Internal CSS</li>
+                <li>External CSS</li>
+            </ul>
+        </div>
+
+        <button>Learn More</button>
+
+    </main>
+
+    <footer>
+        <p>Created using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
