@@ -10,7 +10,6 @@ This repository contains practical work, assignments, and projects completed as 
 - HTML5 – Structure and Semantic Elements
 - CSS3 – Styling and Layout
 - Flexbox and CSS Grid
-- JavaScript – Basics and DOM Manipulation
 - Responsive Web Design
 - Web Pages and Mini Projects
 
@@ -18,7 +17,6 @@ This repository contains practical work, assignments, and projects completed as 
 
 - HTML5
 - CSS3
-- JavaScript
 
 ## Tools Used
 
