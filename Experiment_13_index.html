@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout</title>
+    <style>
+        /* Apply border-box to all elements */
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #243b64;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+        .card {
+            width: 250px;
+            height: 320px;
+            background-color: white;
+            border: 2px solid #243b64;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+        .card img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+        .card h2 {
+            color: darkblue;
+            font-size: 20px;
+        }
+        .card p {
+            color: #555;
+            font-size: 14px;
+        }
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        button {
+            background-color: #243b64;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #4169a1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Products</h1>
+    <div class="container">
+        <div class="card">
+            <img src="C:\New folder\318674_0_z_246sdqv.webp"
+                 alt="Laptop">
+            <h2>Laptop</h2>
+            <p>
+                High-performance laptop
+                for students and professionals.
+            </p>
+            <p class="price">₹45,000</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="card">
+            <img src="C:\New folder\images.jpg"
+                 alt="Headphones">
+            <h2>Headphones</h2>
+            <p>
+                Comfortable headphones
+                with clear sound quality.
+            </p>
+            <p class="price">₹2,000</p>
+            <button>Buy Now</button>
+        </div>
+        <div class="card">
+            <img src="C:\New folder\stella-xs-smartwatch-3514889.webp"
+                 alt="Smartwatch">
+            <h2>Smartwatch</h2>
+            <p>
+                Smartwatch with useful
+                fitness and notification features.
+            </p>
+            <p class="price">₹3,500</p>
+            <button>Buy Now</button>
+        </div>
+    </div>
+</body>
+</html>

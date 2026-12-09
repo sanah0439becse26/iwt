@@ -1,0 +1,45 @@
+/* External CSS */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+}
+header {
+    background-color: #243b64;
+    padding: 20px;
+    text-align: center;
+}
+main {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+.box {
+    background-color: #e3f2fd;
+    padding: 15px;
+    margin: 20px 0;
+    border: 2px solid #243b64;
+}
+h3 {
+    color: darkgreen;
+    font-size: 22px;
+}
+button {
+    background-color: #243b64;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #4169a1;
+}
+footer {
+    background-color: #243b64;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            color: #333;
+        }
+        /* ID Selector */
+        #profile {
+            background-color: white;
+            width: 70%;
+            margin: 30px auto;
+            padding: 25px;
+            border: 2px solid #243b64;
+        }
+        /* Class Selector */
+        .student {
+            color: darkblue;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        /* Element Selector */
+        h2 {
+            color: darkgreen;
+        }
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid blue;
+            padding: 8px;
+        }
+        /* Combined Selector */
+        h2, h3 {
+            text-align: center;
+        }
+        /* Descendant Selector */
+        #profile p {
+            line-height: 1.6;
+        }
+        /* Specificity Demonstration */
+        p {
+            color: gray;
+        }
+        .highlight {
+            color: red;
+        }
+        #special {
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+    <div id="profile">
+        <h1>Student Profile</h1>
+        <h2>Personal Information</h2>
+        <p class="student">
+            Name: Rahul Sharma
+        </p>
+        <p>
+            Course: B.Tech Computer Science
+        </p>
+        <p>
+            College: ABC College
+        </p>
+        <h2>Skills and Hobbies</h2>
+        <ul>
+            <li>C Programming</li>
+            <li>Web Development</li>
+            <li>Reading Books</li>
+            <li>Playing Cricket</li>
+        </ul>
+        <h2>Contact Information</h2>
+        <p>Email: rahul@example.com</p>
+        <label for="name">Enter Your Name:</label>
+        <br><br>
+        <input type="text" id="name"
+               placeholder="Enter name">
+        <h3>CSS Specificity Example</h3>
+        <p>This paragraph uses the element selector.</p>
+        <p class="highlight">
+            This paragraph uses the class selector.
+        </p>
+        <p id="special" class="highlight">
+            This paragraph uses the ID selector.
+        </p>
+    </div>
+</body>
+</html>
